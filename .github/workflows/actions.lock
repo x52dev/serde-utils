@@ -7,12 +7,12 @@ workflows:
         - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
         - 'nicknovitski/nix-develop@v1.2.1'
         - 'nixbuild/nix-quick-install-action@v35'
-        - 'useblacksmith/checkout@v1.8.2'
+        - 'useblacksmith/checkout@v1.8.3'
     '.github/workflows/coverage.yml':
         - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
         - 'codecov/codecov-action@v7.1.1'
         - 'taiki-e/install-action@v2.90.8'
-        - 'useblacksmith/checkout@v1.8.2'
+        - 'useblacksmith/checkout@v1.8.3'
     '.github/workflows/docs-preview.yml':
         - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
         - 'actions/checkout@v7.0.1'
@@ -23,7 +23,7 @@ workflows:
         - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
         - 'actions/checkout@v7.0.1'
         - 'taiki-e/install-action@v2.90.8'
-        - 'useblacksmith/checkout@v1.8.2'
+        - 'useblacksmith/checkout@v1.8.3'
         - 'zizmorcore/zizmor-action@v0.9.2'
     '.github/workflows/release.yml':
         - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
@@ -31,7 +31,7 @@ workflows:
         - 'nixbuild/nix-quick-install-action@v35'
         - 'release-plz/action@v0.5.148'
         - 'rust-lang/crates-io-auth-action@v1.0.6'
-        - 'useblacksmith/checkout@v1.8.2'
+        - 'useblacksmith/checkout@v1.8.3'
 dependencies:
     'actions-rust-lang/setup-rust-toolchain@v2.0.1':
         ref: 'v2.0.1'
@@ -139,9 +139,9 @@ dependencies:
         commit: 'sha1-fe3acb53a98b62c772db35de75ce0e4595e7ca8c'
         owner_id: 43724913
         repo_id: 442947557
-    'useblacksmith/checkout@v1.8.2':
-        ref: 'v1.8.2'
-        commit: 'sha1-2b9fe87d796feea153b455ec2f3125b471a7b0e7'
+    'useblacksmith/checkout@v1.8.3':
+        ref: 'v1.8.3'
+        commit: 'sha1-75c49b6ed30ce59336e9252425796cfcfac155f8'
         owner_id: 156274793
         repo_id: 1107788336
     'zizmorcore/zizmor-action@v0.9.2':

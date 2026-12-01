@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: useblacksmith/checkout@v1.8.2
+        uses: useblacksmith/checkout@v1.8.3
         with:
           fetch-depth: 0
           persist-credentials: true
